@@ -1,6 +1,6 @@
-## RAT.jar
+## RAT
 
-This package contains a jar file which checks the given code satisfies CERT coding standard. RAT.jar is used to process a large number of source code written in java. It won't compile and generate the class file, it will only verify any coding standard violation is present or not. So input should be an error-free(completed successful compilation) java file.
+This package contains a jar file which checks the given code satisfies CERT coding standard. RAT is used to process a large number of source code written in java. It won't compile and generate the class file, it will only verify any coding standard violation is present or not. So input should be an error-free(completed successful compilation) java file.
 For some rules RAT will do an auto fix. 
 
 ##RAT installation
